@@ -1,0 +1,14 @@
+body {
+    background-color: antiquewhite;
+    color:red;
+    font-family: Arial, sans-serif;
+}
+
+form p {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.btn-success {
+    width: 100%;
+}
